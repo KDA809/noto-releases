@@ -13,7 +13,8 @@ Windows 10 & 11 · Your notes stay on your device
 </div>
 
 ---
-
+# check release notes for new features :)
+### Mac version is available however it requires manual updates 
 ## Get started
 
 1. Open the **[latest release](https://github.com/KDA809/noto-releases/releases/latest)**.
